@@ -1,0 +1,1 @@
+# Temperatura-Atual-Open-Meteo-
